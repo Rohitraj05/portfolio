@@ -10,11 +10,11 @@ import { fadeIn, textVariant } from "../utils/motion";
 // 🖼️ Import your project images
 import Myportfolio from "../assets/Myportfolio.png";
  
-import BookStore from "../assets/bookstore.png";
+import BookStore from "../assets/BookStore.png";
  
 import ecommerce from "../assets/ecommerce.png";
 
-import foody from "../assets/foody .png"
+import foody from "../assets/foody.png"
 import traslate from "../assets/translate.png"
 
 // ✅ Project Data
