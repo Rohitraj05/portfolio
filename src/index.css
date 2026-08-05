@@ -10,6 +10,14 @@
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
   scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 transition-colors duration-300;
+}
+
+.dark body {
+  @apply bg-primary text-white;
   color-scheme: dark;
 }
 
@@ -216,4 +224,46 @@
       -2.6em 0em 0 0em rgba(255, 255, 255, 0.7),
       -1.8em -1.8em 0 0em #ffffff;
   }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-gray-200 dark:bg-[#050816];
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-[#aaa6c3] rounded-md;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-cyan-500 dark:bg-[#915eff];
+}
+
+/* Text Selection */
+::selection {
+  background: #915eff;
+  color: #fff;
+}
+
+/* Glassmorphism Classes */
+.glassmorphism {
+  @apply bg-white/50 dark:bg-white/5 backdrop-blur-md border border-gray-200 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.1)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
+}
+
+.glassmorphism-card {
+  @apply bg-white/70 dark:bg-[#151030]/60 backdrop-blur-md border border-gray-200 dark:border-white/5;
+  box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.25);
+}
+
+/* Modal Scrollbar */
+.modal-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.modal-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.1);
+}
+.modal-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 4px;
 }

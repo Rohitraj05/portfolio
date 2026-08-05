@@ -14,6 +14,8 @@ import { Hero } from "./hero";
 import { Navbar } from "./navbar";
 import { Tech } from "./tech";
 import { Works } from "./works";
+import { Achievements } from "./Achievements";
+import { CodingProfiles } from "./CodingProfiles";
 
 export {
   About,
@@ -27,4 +29,6 @@ export {
   StarsCanvas,
   Tech,
   Works,
+  Achievements,
+  CodingProfiles,
 };

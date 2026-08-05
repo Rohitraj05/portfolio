@@ -380,3 +380,81 @@ export const SOCIALS = [
     link: "https://github.com/sanidhyy",
   },
 ] as const;
+
+// Skills (Categorized)
+export const SKILLS = [
+  {
+    category: "Programming Languages",
+    skills: ["JavaScript", "TypeScript"],
+  },
+  {
+    category: "Frontend",
+    skills: ["HTML", "CSS", "React", "Next.js", "Redux", "Tailwind CSS", "Bootstrap"],
+  },
+  {
+    category: "Backend",
+    skills: ["Node.js", "Express.js"],
+  },
+  {
+    category: "Databases",
+    skills: ["MongoDB", "MySQL"],
+  },
+  {
+    category: "Tools",
+    skills: ["Postman", "VS Code"],
+  },
+  {
+    category: "Cloud",
+    skills: ["Vercel", "Netlify", "Firebase"],
+  },
+  {
+    category: "Version Control",
+    skills: ["Git", "GitHub"],
+  },
+  {
+    category: "Design",
+    skills: ["Figma"],
+  }
+] as const;
+
+// Achievements
+export const ACHIEVEMENTS = [
+  { title: "Projects Completed", value: "20+" },
+  { title: "Certificates Earned", value: "5+" },
+  { title: "Coding Hours", value: "1000+" },
+  { title: "Hackathons", value: "2" },
+] as const;
+
+// Coding Profiles
+export const CODING_PROFILES = [
+  {
+    name: "GitHub",
+    link: "https://github.com/placeholder",
+    icon: "github-icon", // We will use react-icons in the component
+  },
+  {
+    name: "LeetCode",
+    link: "https://leetcode.com/placeholder",
+    icon: "leetcode-icon",
+  },
+  {
+    name: "LinkedIn",
+    link: "https://linkedin.com/in/placeholder",
+    icon: "linkedin-icon",
+  },
+  {
+    name: "HackerRank",
+    link: "https://hackerrank.com/placeholder",
+    icon: "hackerrank-icon",
+  },
+  {
+    name: "GeeksforGeeks",
+    link: "https://auth.geeksforgeeks.org/user/placeholder",
+    icon: "gfg-icon",
+  },
+  {
+    name: "CodeChef",
+    link: "https://codechef.com/users/placeholder",
+    icon: "codechef-icon",
+  }
+] as const;
